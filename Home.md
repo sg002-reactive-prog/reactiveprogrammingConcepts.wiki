@@ -1,2 +1,2 @@
-**Question 1: ( Week Beginning 22/10/2018)**
-## What is Reactive Programming? Why should I use it?
+Wiki Page for the questions discussed in reactive programming slack channel
+https://meet-a-mentor.slack.com
