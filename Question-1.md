@@ -12,6 +12,7 @@ Programming in reactive way, allows systems to be more responsive in their inter
 2) The reactive system helps create software that is highly responsive, highly loose coupled and highly performant, that introduces little to no bottlenecks and fail safely! (Theoretically at least!)
 
 **Answer 3 ( from @lakshmi)**
+
 There are lot of explanation about reactive programming on the internet. If you think about it Reactive Programming actually is not new, we are aware of the basic concepts it tries to achieve. it is an architecture model which emphasizes on four well known important concepts to build scalable and response applications.
 
 Let's start with the formal definition defined in the Reactive Manifesto https://www.reactivemanifesto.org/
