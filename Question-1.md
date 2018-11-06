@@ -42,3 +42,16 @@ Some links I found really useful
 https://medium.com/corebuild-software/why-you-should-learn-reactive-programming-51b6ffc31425
 https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 http://2015.jokerconf.com/talks/venkat2/
+
+**Difference between Reactive Programming and Reactive Systems**
+**Answer from @Rakesh Singh Chauhan**
+I read about reactive programming and Reactive system from  https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems and my brief take on it as follow.
+
+Reactive programming is a subset of asynchronous programming and a paradigm where the availability of new information drives the logic forward rather than having control flow driven by a thread of execution.
+It supports decomposing the problem into multiple discrete steps where each can be executed in an asynchronous  and non-blocking fashion, and then be composed to produce a workflow-possibly unbounded in its inputs and outputs
+Asynchronous is very important technique in reactive programming since it allows for non-blocking execution-where threads of execution competing for a shared resource don’t need to wait by blocking, and can as such perform other useful work while the resource is occupied.
+Reactive programming is generally event-driven, in contrast to reactive systems, which are message-driven.
+The application program interface (API) for reactive programming libraries are generally either:
+Callback-based—where anonymous side-effecting callbacks are attached to event sources and are being invoked when events pass through the dataflow chain.
+Declarative—through functional composition, usually using well-established combinators like map, filter, fold etc.
+
