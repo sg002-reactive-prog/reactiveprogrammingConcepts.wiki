@@ -43,9 +43,10 @@ https://medium.com/corebuild-software/why-you-should-learn-reactive-programming-
 https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 http://2015.jokerconf.com/talks/venkat2/
 
-** Difference between Reactive Programming and Reactive Systems **
+**Difference between Reactive Programming and Reactive Systems**
 
 **Answer 4 ( from @Rakesh Singh Chauhan)**
+
 I read about reactive programming and Reactive system from  https://www.oreilly.com/ideas/reactive-programming-vs-reactive-systems and my brief take on it as follow.
 
 Reactive programming is a subset of asynchronous programming and a paradigm where the availability of new information drives the logic forward rather than having control flow driven by a thread of execution.
