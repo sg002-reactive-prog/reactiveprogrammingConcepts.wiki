@@ -3,7 +3,7 @@
  ### Back Pressure
 ###  Explain the different strategies to handle back pressure with examples, What are the pros and cons of each strategy? 
 
-@channel
+
 Some simple examples of how backpressure is handled in RxJava2 with Flowable
 https://github.com/sg002-reactive-prog/reactiveprogrammingConcepts/tree/master/src/main/java/com.example.reactiveprogamming/backpressure
 
